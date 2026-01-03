@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 9
+names: ['1000taka', '100taka', '10taka', '200taka', '20taka', '2taka', '500taka', '50taka', '5taka']
+
+roboflow:
+  workspace: yoo-rqfhm
+  project: bangladeshi-taka-note-detection
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/yoo-rqfhm/bangladeshi-taka-note-detection/dataset/1
